@@ -1,7 +1,7 @@
 const API_BASE = "https://dummyjson.com";
 
 function urlApi(chemin, base) {
-    return new URL(chemin, `${base.replace(/\/+$/, "")}/`);
+    return new URL(chemin, `${base.replace(/\/$/, "")}/`);
 }
 
 export async function chargerUtilisateurs(

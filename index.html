@@ -47,7 +47,7 @@
     </header>
 
     <main class="container">
-        <section id="recherche" class="section search-hero" aria-labelledby="recherche-title">
+        <section id="recherche" class="section search-hero">
             <div class="hero-copy">
                 <h2 id="recherche-title">Trouvez votre place dans la promotion.</h2>
                 <p>Explorez l’annuaire des étudiants de troisième année de l’ISTILE.</p>
@@ -71,7 +71,7 @@
                 <p class="search-panel-label">Annuaire étudiant</p>
                 <h3>Qui recherchez-vous&nbsp;?</h3>
                 <p>Entrez un nom ou un prénom pour retrouver un étudiant.</p>
-                <form class="search-form" role="search">
+                <form class="search-form" id="recherche-formulaire" role="search">
                     <label for="recherche-etudiant">Nom ou prénom</label>
                     <div class="search-controls">
                         <input
@@ -80,7 +80,7 @@
                             name="recherche"
                             placeholder="Ex. Aïcha Ngo"
                         >
-                        <button type="button">Rechercher</button>
+                        <button type="submit">Rechercher</button>
                     </div>
                 </form>
             </div>
@@ -91,9 +91,9 @@
                 <div>
                     <p class="eyebrow">La communauté ISTILE</p>
                     <h2 id="etudiants-title">Les étudiants</h2>
-                    <p>Découvrez les six premiers étudiants de l’annuaire.</p>
+                    <p>Recherchez parmi les étudiants de l’annuaire.</p>
                 </div>
-                <span class="student-count">6 profils affichés</span>
+                <span class="student-count" id="student-count" aria-live="polite">6 profils affichés</span>
             </div>
             <div class="student-grid">
                 <article class="student-card">
@@ -193,6 +193,7 @@
                     </dl>
                 </article>
             </div>
+            <p id="recherche-vide" role="status" hidden>Aucun étudiant ne correspond à votre recherche.</p>
         </section>
 
         <section id="contact" class="section contact-section" aria-labelledby="contact-title">
@@ -217,5 +218,6 @@
             <a href="#recherche">Retour en haut ↑</a>
         </div>
     </footer>
+    <script type="module" src="src/recherche.js"></script>
 </body>
 </html>
